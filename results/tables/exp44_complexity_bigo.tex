@@ -1,0 +1,16 @@
+\begin{table}[t]
+  \centering
+  \caption{Asymptotic per-snapshot time complexity. $S$: array elements; $G$: grid points per spatial axis ($G^2$ search grid); $N=\sqrt{S}$: per-axis ULA length and $G_\theta,G_\rho$ the angle/range grid for the near-field baseline.}
+  \label{tab:complexity_bigo}
+  \begin{tabular}{ll}
+    \toprule
+    Method & Time complexity \\
+    \midrule
+    MF & $\mathcal{O}(G^2 S)$ \\
+    MF-CNN & $\mathcal{O}(G^2 S)$ + net; rebuild $\mathcal{O}(G^2 S^2)$ per traj. \\
+    MUSIC & $\mathcal{O}(S^3 + G^2 S^2)$ \\
+    MT-CNN & $\mathcal{O}(S)$ (network, grid-free) \\
+    NF-Subspace & $\mathcal{O}(N^3 + G_\theta G_\rho N^2)$ per axis \\
+    \bottomrule
+  \end{tabular}
+\end{table}

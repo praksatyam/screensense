@@ -1,0 +1,16 @@
+\begin{table}[t]
+  \centering
+  \caption{Per-snapshot multiply--accumulate operations (MACs) and measured single-thread CPU inference time. A complex MAC is counted as four real MACs; CNN MACs are exact forward-hook counts. Subspace methods are eigendecomposition-bound, so their time exceeds what the MAC count alone implies.}
+  \label{tab:complexity_measured}
+  \begin{tabular}{lrr}
+    \toprule
+    Method & MACs & Time [\textmu s] \\
+    \midrule
+    MF & 78,400 & 72.64 \\
+    MF-CNN & 1,018,368 & 6608.78 \\
+    MUSIC & 4,111,345 & 947.82 \\
+    MT-CNN & 1,389,504 & 619.22 \\
+    NF-Subspace & 2,631,118 & 11334.62 \\
+    \bottomrule
+  \end{tabular}
+\end{table}

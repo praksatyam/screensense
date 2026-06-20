@@ -1,0 +1,17 @@
+config,number_of_elements,rmse_mm
+"moving, W=S/2",25,2.4503
+"moving, W=S/2",49,8.1932
+"moving, W=S/2",100,22.5649
+"moving, W=S/2",196,45.0555
+"static, W=S/2",25,0.4572
+"static, W=S/2",49,0.6729
+"static, W=S/2",100,0.5413
+"static, W=S/2",196,0.6114
+"moving, W=16",25,3.4224
+"moving, W=16",49,5.1524
+"moving, W=16",100,8.4967
+"moving, W=16",196,16.2365
+"static, W=16",25,0.4543
+"static, W=16",49,0.6729
+"static, W=16",100,0.5413
+"static, W=16",196,0.6114

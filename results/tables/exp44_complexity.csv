@@ -1,0 +1,6 @@
+method,macs,time_us_per_snapshot,notes
+MF,78400,72.6439,
+MF-CNN,1018368,6608.7811,param-net 939968 + correlation 78400; one-time template rebuild 3841600 per trajectory
+MUSIC,4111345,947.8226,cov 230496 + EVD~117649 (order est.) + search 3763200
+MT-CNN,1389504,619.2155,
+NF-Subspace,2631118,11334.6229,"per axis: cov 19600 + EVD~343 (order est.) + search 1295616 (A=241, R=32); x2 axes"
