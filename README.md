@@ -2,6 +2,9 @@
 
 ScreenSense is a research repository for evaluating and comparing signal processing and deep learning approaches for near-field sensing and localization tasks. The project combines simulation code, baseline implementations, training pipelines, and experiment scripts in a single reproducible framework.
 
+![RP Poster](results/poster.png "wassup dog :D")
+
+
 This project is part of the [Research Project](https://github.com/TU-Delft-CSE/Research-Project) in collaboration with the Embedded AI Lab at [TU Delft](https://github.com/TU-Delft-CSE).
 
 ## Overview
@@ -34,6 +37,12 @@ Example experiment entry points are available under the [experiments](experiment
 
 ```bash
 python experiments/30_realistic_robustness.py
+```
+
+### 4. Run Demo
+The demo uses the trained models and core algorithms for simulation. Launch it using:
+```bash
+python experiments/demo_live.py
 ```
 
 Training scripts are available under [training](training). You can also inspect the [AI-Subspace-Methods](AI-Subspace-Methods) folder for the underlying subspace-method implementation.
